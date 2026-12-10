@@ -2,15 +2,10 @@
 
 Повтаря тялото на цикъла, докато дадено условие е вярно.
 
-<pre style="color-scheme: light dark;
-    --keyword-color: light-dark(#1d4ed8, #f74a4a);
-    --placeholder-color: light-dark(#0f766e, #abb4e7);"><code><strong
-    style="font-size: 1.25em; color: var(--keyword-color);">while </strong> <em
-    style="font: italic 0.9em sans-serif; color: var(--placeholder-color);">*условие*</em><strong
-    style="font-size: 1.25em; color: var(--keyword-color);"> :</strong>
-    <em style="font: italic 0.9em sans-serif; color: var(--placeholder-color);">*тяло*</em>
-    <em style="font: italic 0.9em sans-serif; color: var(--placeholder-color);">*тяло*</em>
-    <em style="font: italic 0.9em sans-serif; color: var(--placeholder-color);">*тяло*</em></code></pre>
+```python
+while условие:
+    ...  # тяло на цикъла
+```
 
 Как точно работи?
 1. Проверява дали условието е вярно
